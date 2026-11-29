@@ -19,10 +19,10 @@ spring:
             certificate: classpath:certificates/tls/localhost.ca.crt.pem
         test_esteid2018-crl:
           truststore:
-            certificate: /etc/ocspcrl/secrets/eid/TEST_of_ESTEID2018.crt.pem
+            certificate: classpath:certificates/eid/TEST_of_ESTEID2018.crt.pem
         test_esteid2025-crl:
           truststore:
-            certificate: /etc/ocspcrl/secrets/eid/testEEGovCA2025.crt.pem
+            certificate: classpath:certificates/eid/testEEGovCA2025.crt.pem
 
 management:
   endpoints:
